@@ -1,0 +1,17 @@
+# 依赖与构建产物
+node_modules
+dist
+dist-ssr
+TimeLog.html
+*.local
+
+# 编辑器与系统文件
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
